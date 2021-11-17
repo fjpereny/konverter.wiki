@@ -1,5 +1,3 @@
-# Supported Operating Systems
-
 ## Microsoft Windows
 
 |       Version           |      Can Run Any Version        |      Supported            |
