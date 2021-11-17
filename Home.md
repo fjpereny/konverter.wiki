@@ -1,5 +1,4 @@
-# Konverter
-Konverter is a [free](https://www.gnu.org/philosophy/free-sw.html), flexible and extensible engineering and scientific unit converter.
+Welcome to the Konverter Wiki!
 
 
 ## License
