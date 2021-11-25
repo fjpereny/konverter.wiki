@@ -17,7 +17,7 @@ Tables are stored in the following format:
 
 Example:
 
-![Table Format Example (Acceleration.dat)](https://github.com/fjpereny/konverter/blob/main/images/Table%20Example.png)
+![Table Format Example (Acceleration.dat)](https://github.com/fjpereny/konverter/blob/main/images/table-example.png)
 
 ### Default Data
 Konverter contains many tables of engineering and scientific conversions.  Default (built-in) data is stored as CSV (comma-separated values) in the `/data/default` folder.  Default files have the `.dat` extension to avoid confusion with user-created CSV data.  The files can be viewed and edited with any spreadsheet or text-editor application that supports CSV.
