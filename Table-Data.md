@@ -1,5 +1,5 @@
-## Table Data
-### Data Format
+# Table Data
+## Data Format
 All data is stored in [CSV (comma-separated value)](https://en.wikipedia.org/wiki/Comma-separated_values) format.  
 
 Tables are stored in the following format:
@@ -26,7 +26,7 @@ Konverter contains many tables of engineering and scientific conversions.  Defau
 
 ***[If you find an incorrect conversion please report it.](https://github.com/fjpereny/konverter/issues)***
 
-## Custom Data
+### Custom Data
 User-created tables are created as CSV (comma-separated values) files and stored in the ``/data`` folder.  User created files have the `.csv` extension to help avoid confusion with default tables.  The files can be viewed and edited with any spreadsheet or text-editor application that supports CSV files.
 
 ## Cutom Data
