@@ -28,9 +28,11 @@ Konverter contains many tables of engineering and scientific conversions.  Defau
 ## Custom Data
 User-created tables are created as CSV (comma-separated values) files and stored in the ``/data`` folder.  User created files have the `.csv` extension to help avoid confusion with default tables.  The files can be viewed and edited with any spreadsheet or text-editor application that supports CSV files.
 
-## Cutom Data
-### Custom Unit
 
-### Custom Unit Master
+## Master Unit
+All conversion tables have a Master Unit.  All values in the data table are relative to the Master Unit only.  The Master Unit value cannot be edited or removed.  This prevents unintended consequences and logical errors.  The Master Unit is assigned the value of 1.0 automatically by the program.
 
-### Custom Unit Data
+It is possible to change the master unit of custom tables.  Doing so will assign the value of 1.0 to a new unit, and automatically change all table values to be relative to the new unit.  This preserves all existing conversions.  After selecting a new Master Unit, the previous Master Unit will be able to be modified while the new Master Unit will not.
+
+To change the Master Unit, first set the program into edit mode by clicking the `Enable Editing` checkbox.  This will enable the `Change Master` button and unit selection menu.  Clicking the `Change Master` button will assign a new Master Unit to this table.
+
